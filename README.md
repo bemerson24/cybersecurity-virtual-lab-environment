@@ -9,7 +9,7 @@
 
 **Project index:** [Published projects and open investigations](docs/project-index.md) — case studies and technical status.
 
-**Current priority:** Preserve and document the verified Windows 11 / Kali internal-network baseline, finish remaining isolation evidence, and prepare a controlled security-event investigation.
+**Current priority:** Preserve the validated network and firewall baseline, package the offline Python event-analysis prototype, and investigate Security Onion detection and ingestion health.
 
 ## Current primary lab: Windows 11 + Kali (transition verified November 19, 2026)
 
@@ -147,3 +147,11 @@ While starting a Windows 11 VM in Oracle VirtualBox, I initially encountered a b
 - I saved final isolated-baseline snapshots of both VMs (reported during setup). Screenshots and command outputs remain subject to privacy review before publication.
 
 [Read the full dated configuration, troubleshooting and evidence record](docs/windows11-kali-cyberlab-validation-2026-11-19.md).
+
+## Security investigation milestones — December 2026
+
+- [Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md): scoped ICMP and TCP firewall tests, packet capture comparison, cleanup and restart persistence. Active IPv6 and broader containment remain unverified.
+- [Python security event analysis](docs/python-security-event-analysis.md): offline authentication-event analysis results documented; original source, fixture and reproducibility package pending.
+- [Security Onion historical PCAP investigation](docs/security-onion-pcap-investigation-2026-12-02.md): Zeek connection/HTTP correlation verified; Suricata alert generation and indexing not established.
+
+These extend existing security operations work rather than represent a production SOC deployment. The next phase prioritizes evidence review, reproducibility and platform health before additional projects.
