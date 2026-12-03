@@ -9,7 +9,7 @@ I document hands-on projects and investigations involving Linux, Windows, virtua
 
 **Project index:** [Published projects and open investigations](docs/project-index.md) — case studies and technical status.
 
-**Current focus:** Evidence quality, privacy, technical accuracy and reproducible security investigations. I have published a [read-only PowerShell event timeline collector](docs/powershell-event-timeline-collector.md) with a documented Windows 11 test matrix; the separate controlled security-event investigation remains a planned milestone.
+**Current focus:** Evidence quality, privacy, technical accuracy and reproducible security investigations. I have published a [read-only PowerShell event timeline collector](docs/powershell-event-timeline-collector.md) with a documented Windows 11 test matrix; offline authentication-event analysis and historical network-metadata investigation results are now documented; a separate full Windows event triage case remains outstanding.
 
 ## Technical domains
 
@@ -76,3 +76,11 @@ Those roles strengthened my troubleshooting, recordkeeping, communication, and p
 ## Evidence and scope
 
 I document the environment, procedures, observations, and limitations for each project. Laboratory exercises, retrospective accounts and planned work are distinguished from verified operational findings and professional employment.
+
+## Security investigation milestones — December 2026
+
+- [Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md): scoped ICMP and TCP firewall tests, packet capture comparison, cleanup and restart persistence. Active IPv6 and broader containment remain unverified.
+- [Python security event analysis](docs/python-security-event-analysis.md): offline authentication-event analysis results documented; original source, fixture and reproducibility package pending.
+- [Security Onion historical PCAP investigation](docs/security-onion-pcap-investigation-2026-12-02.md): Zeek connection/HTTP correlation verified; Suricata alert generation and indexing not established.
+
+These extend existing security operations work rather than represent a production SOC deployment. The next phase prioritizes evidence review, reproducibility and platform health before additional projects.
