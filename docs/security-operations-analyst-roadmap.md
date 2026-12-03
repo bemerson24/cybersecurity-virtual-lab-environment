@@ -41,3 +41,11 @@ These results concern my personal endpoints and lab environments. They do not re
 - [ ] Publish endpoint/identity and phishing case studies.
 - [ ] Publish an incident-response runbook.
 
+
+## Security investigation milestones — December 2026
+
+- [Network isolation and firewall validation](cyberlab-firewall-validation-2026-11-25.md): scoped ICMP and TCP firewall tests, packet capture comparison, cleanup and restart persistence. Active IPv6 and broader containment remain unverified.
+- [Python security event analysis](python-security-event-analysis.md): offline authentication-event analysis results documented; original source, fixture and reproducibility package pending.
+- [Security Onion historical PCAP investigation](security-onion-pcap-investigation-2026-12-02.md): Zeek connection/HTTP correlation verified; Suricata alert generation and indexing not established.
+
+These extend existing security operations work rather than represent a production SOC deployment. The next phase prioritizes evidence review, reproducibility and platform health before additional projects.
