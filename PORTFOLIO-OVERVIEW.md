@@ -77,10 +77,20 @@ Those roles strengthened my troubleshooting, recordkeeping, communication, and p
 
 I document the environment, procedures, observations, and limitations for each project. Laboratory exercises, retrospective accounts and planned work are distinguished from verified operational findings and professional employment.
 
+## Fall 2026 academic final projects
+
+Three Clark College cybersecurity final projects are documented in this repository, with [12 privacy-reviewed evidence images](evidence/fall-2026/README.md) and a reproducible Python project.
+
+| Course | Case study | Demonstrated result |
+|---|---|---|
+| CBAS 321 — Enterprise Networking Foundation | [P12: Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md) | Scoped ICMP/TCP access, packet-level validation and restart persistence; broader containment unverified |
+| CBAS 361 — Cybersecurity Programming & Scripting Foundation | [P13: Python security event analysis](docs/python-security-event-analysis.md) · [Runnable project](projects/python-security-event-analysis/README.md) | 16 events, one repeated-failure alert in 3.52 seconds and five passing detection assertions |
+| CBAS 371 — Cybersecurity Foundation | [P14: Security Onion investigation](docs/security-onion-pcap-investigation-2026-12-02.md) | Historical PCAP import and Zeek correlation; Suricata alerts and indexing remain unverified |
+
 ## Security investigation milestones — December 2026
 
 - [Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md): scoped ICMP and TCP firewall tests, packet capture comparison, cleanup and restart persistence. Active IPv6 and broader containment remain unverified.
-- [Python security event analysis](docs/python-security-event-analysis.md): offline authentication-event analysis results documented; original source, fixture and reproducibility package pending.
+- [Python security event analysis](docs/python-security-event-analysis.md): offline authentication-event analysis results documented; [original source, sanitized fixture and reproducibility package](projects/python-security-event-analysis/README.md) published.
 - [Security Onion historical PCAP investigation](docs/security-onion-pcap-investigation-2026-12-02.md): Zeek connection/HTTP correlation verified; Suricata alert generation and indexing not established.
 
-These extend existing security operations work rather than represent a production SOC deployment. The next phase prioritizes evidence review, reproducibility and platform health before additional projects.
+These extend existing security operations work rather than represent a production SOC deployment. The fall-quarter evidence and reproducibility package were published December 11, 2026; remaining technical questions concern broader containment and platform health, not missing final-project artifacts.
