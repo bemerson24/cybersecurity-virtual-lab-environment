@@ -1,8 +1,6 @@
 # Python Security Event Analysis
 
-**Status:** Offline prototype results recorded December 3, 2026; original source, sanitized fixture and four final-project evidence figures published December 11, 2026.
-
-**Academic context:** CBAS 361 — Cybersecurity Programming & Scripting Foundation, Clark College, Fall 2026. Final report submitted December 7, 2026.
+**Status:** Offline prototype results recorded December 3, 2026; original source, sanitized fixture and four supporting evidence figures published December 11, 2026.
 
 [Reproduce the experiment](../projects/python-security-event-analysis/README.md).
 
@@ -30,12 +28,12 @@ The input-validation workflow checks required CSV fields including EventID, Time
 ## Publication boundary
 The [reproducibility package](../projects/python-security-event-analysis/README.md) contains the recovered original source, sanitized CSV, expected output and verification record. Its README records the original and publication SHA-256 values separately. The original private dataset is not published. A repeated-failure alert is not proof of compromise; overlapping windows can generate overlapping alerts, reporting assumes UTC and embedded tests are fixture-specific. No live collection, production deployment or broader detection accuracy is claimed.
 
-## Final-project evidence
+## supporting evidence
 
-- [Structured Windows authentication events](../evidence/fall-2026/CBAS361/CBAS361_Figure_1.png)
-- [Detection output and five assertions](../evidence/fall-2026/CBAS361/CBAS361_Figure_2.png)
-- [Invalid timestamp and exit code 1](../evidence/fall-2026/CBAS361/CBAS361_Figure_3.png)
-- [Original dataset final SHA-256](../evidence/fall-2026/CBAS361/CBAS361_Figure_4.png)
+- [Structured Windows authentication events](../evidence/fall-2026/P13/01-structured-authentication-events.png)
+- [Detection output and five assertions](../evidence/fall-2026/P13/02-detection-validation-results.png)
+- [Invalid timestamp and exit code 1](../evidence/fall-2026/P13/03-invalid-timestamp-handling.png)
+- [Original dataset final SHA-256](../evidence/fall-2026/P13/04-dataset-integrity.png)
 
 [Privacy review and evidence manifest](../evidence/fall-2026/README.md).
 

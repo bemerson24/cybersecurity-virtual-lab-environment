@@ -148,15 +148,15 @@ While starting a Windows 11 VM in Oracle VirtualBox, I initially encountered a b
 
 [Read the full dated configuration, troubleshooting and evidence record](docs/windows11-kali-cyberlab-validation-2026-11-19.md).
 
-## Fall 2026 academic final projects
+## Selected security investigations
 
-Three Clark College cybersecurity final projects are documented in this repository, with [12 privacy-reviewed evidence images](evidence/fall-2026/README.md) and a reproducible Python project.
+Three controlled security investigations are documented in this repository, with [12 privacy-reviewed evidence images](evidence/fall-2026/README.md) and a reproducible Python project.
 
-| Course | Case study | Demonstrated result |
+| Technical focus | Case study | Demonstrated result |
 |---|---|---|
-| CBAS 321 — Enterprise Networking Foundation | [P12: Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md) | Scoped ICMP/TCP access, packet-level validation and restart persistence; broader containment unverified |
-| CBAS 361 — Cybersecurity Programming & Scripting Foundation | [P13: Python security event analysis](docs/python-security-event-analysis.md) · [Runnable project](projects/python-security-event-analysis/README.md) | 16 events, one repeated-failure alert in 3.52 seconds and five passing detection assertions |
-| CBAS 371 — Cybersecurity Foundation | [P14: Security Onion investigation](docs/security-onion-pcap-investigation-2026-12-02.md) | Historical PCAP import and Zeek correlation; Suricata alerts and indexing remain unverified |
+| Network security | [P12: Network isolation and firewall validation](docs/cyberlab-firewall-validation-2026-11-25.md) | Scoped ICMP/TCP access, packet-level validation and restart persistence; broader containment unverified |
+| Detection engineering | [P13: Python security event analysis](docs/python-security-event-analysis.md) · [Runnable project](projects/python-security-event-analysis/README.md) | 16 events, one repeated-failure alert in 3.52 seconds and five passing detection assertions |
+| Network security monitoring | [P14: Security Onion investigation](docs/security-onion-pcap-investigation-2026-12-02.md) | Historical PCAP import and Zeek correlation; Suricata alerts and indexing remain unverified |
 
 ## Security investigation milestones — December 2026
 
@@ -164,4 +164,4 @@ Three Clark College cybersecurity final projects are documented in this reposito
 - [Python security event analysis](docs/python-security-event-analysis.md): offline authentication-event analysis results documented; [original source, sanitized fixture and reproducibility package](projects/python-security-event-analysis/README.md) published.
 - [Security Onion historical PCAP investigation](docs/security-onion-pcap-investigation-2026-12-02.md): Zeek connection/HTTP correlation verified; Suricata alert generation and indexing not established.
 
-These extend existing security operations work rather than represent a production SOC deployment. The fall-quarter evidence and reproducibility package were published December 11, 2026; remaining technical questions concern broader containment and platform health, not missing final-project artifacts.
+These extend existing security operations work rather than represent a production SOC deployment. The December 2026 evidence and reproducibility package were published December 11, 2026; remaining technical questions concern broader containment and platform health, not missing publication artifacts.

@@ -2,7 +2,7 @@
 
 **Status:** Offline network-metadata investigation completed December 2, 2026; detection and indexing verification incomplete.
 
-**Academic context:** CBAS 371 — Cybersecurity Foundation, Clark College, Fall 2026 final project. Four privacy-reviewed final-project evidence images published December 11, 2026.
+Four privacy-reviewed evidence images were published December 11, 2026.
 
 ## Environment
 Security Onion Import mode in a KVM guest on Linux Mint; two vCPUs, 4 GB RAM and 150 GiB virtual disk. Host had 8 GB RAM and mechanical storage. Installation media was verified, hardware virtualization enabled and a private virtual network configured. SSH replaced an unreliable graphical console. The guest HTTPS certificate fingerprint was compared with the browser-presented fingerprint before accepting a local exception and authenticating.
@@ -25,14 +25,14 @@ Browser upload did not produce observable artifacts. Transferred the 1,104-byte 
 The historical training capture was not household traffic. Zeek records support reconstruction of an HTTP transaction, not a compromise finding. No successful Suricata alert or Elasticsearch indexing was independently established. Internal TLS timeouts, detection synchronization errors and incomplete initial Fleet configuration were observed; their exact causal relationship to missing telemetry remains unverified. Empty results are not evidence of an absence of suspicious activity.
 
 ## Follow-up acceptance criteria
-Assess storage and memory bottlenecks; verify platform health and detection synchronization; repeat a known test capture and independently confirm alert generation, ingestion and console retrieval before claiming end-to-end detection. Final-project evidence is published below; end-to-end detection remains unverified.
+Assess storage and memory bottlenecks; verify platform health and detection synchronization; repeat a known test capture and independently confirm alert generation, ingestion and console retrieval before claiming end-to-end detection. supporting evidence is published below; end-to-end detection remains unverified.
 
-## Final-project evidence
+## supporting evidence
 
-- [Security Onion Console access](../evidence/fall-2026/CBAS371/Figure_1_SOC_access.png)
-- [Historical PCAP import completion](../evidence/fall-2026/CBAS371/Figure_2_PCAP_import.png)
-- [Zeek correlation and zero-byte Suricata EVE output](../evidence/fall-2026/CBAS371/Figure_3_Zeek_and_Suricata.png)
-- [Grid resource health](../evidence/fall-2026/CBAS371/Figure_4_Grid_resource_health.png)
+- [Security Onion Console access](../evidence/fall-2026/P14/Figure_1_SOC_access.png)
+- [Historical PCAP import completion](../evidence/fall-2026/P14/Figure_2_PCAP_import.png)
+- [Zeek correlation and zero-byte Suricata EVE output](../evidence/fall-2026/P14/Figure_3_Zeek_and_Suricata.png)
+- [Grid resource health](../evidence/fall-2026/P14/Figure_4_Grid_resource_health.png)
 
 [Privacy review and evidence manifest](../evidence/fall-2026/README.md).
 

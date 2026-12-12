@@ -1,6 +1,6 @@
 # Python Security Event Analysis — reproducibility package
 
-CBAS 361 — Cybersecurity Programming & Scripting Foundation, Fall 2026, Clark College. Final report submitted December 7, 2026. See [case study](../../docs/python-security-event-analysis.md).
+Controlled Windows lab investigation, November–December 2026. See [case study](../../docs/python-security-event-analysis.md).
 
 ## Run
 
@@ -22,7 +22,7 @@ Expected output: 16 records, 12 successful logons, four failed logons, one alert
 | Published CSV copy | `043d4cfdd311da70b6389b1fb57ac19980540384c196b85bf45cc1afc4259fb4` |
 | Original and published Python source | `0c75122ac705afbc3300900ac21f787ca07ef96369fc0a9d5f6929212860bb04` |
 
-The original CSV hash matches the submitted final checksum screenshot; the original CSV is not included in the publication package.
+The original CSV hash matches the original dataset integrity screenshot; the original CSV is not included in the publication package.
 
 ## Limitations
 
