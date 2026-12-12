@@ -1,0 +1,8 @@
+Closeout verification — 2026-12-10 (Pacific)
+Python 3.13.5
+Original and sanitized dataset stdout matched exactly. Both exited 0.
+missing file: PASS (exit 1) — ERROR: Authentication event file not found.
+missing headers: PASS (exit 1) — ERROR: Unable to load event data: Required CSV columns are missing.
+invalid timestamp: PASS (exit 1) — ERROR: Unable to load event data: Invalid timestamp on row 2.
+missing required value: PASS (exit 1) — ERROR: Unable to load event data: Missing Account on row 2.
+timezone missing: PASS (exit 1) — ERROR: Unable to load event data: Invalid timestamp on row 2.

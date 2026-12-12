@@ -1,0 +1,32 @@
+Total authentication records: 16
+Successful logon records: 12
+Failed logon records: 4
+Other event records: 0
+
+Failed Authentication Timeline
+--------------------------------------------------
+2026-11-26 00:07:13 UTC | LabAdmin | Record 7417
+2026-11-26 00:16:05 UTC | LabAdmin | Record 7437
+2026-11-26 00:16:08 UTC | LabAdmin | Record 7438
+2026-11-26 00:16:09 UTC | LabAdmin | Record 7439
+
+Security Detection Results
+--------------------------------------------------
+ALERT: Repeated authentication failures
+Account: LabAdmin
+Failures: 3
+Elapsed time: 3.52 seconds
+First record: 7437
+Last record: 7439
+
+Total alerts: 1
+
+Detection Validation Tests
+--------------------------------------------------
+PASS: Empty event list
+PASS: Isolated authentication failure
+PASS: Repeated authentication failures
+PASS: Higher detection threshold
+PASS: Shorter detection window
+
+All validation tests passed.
